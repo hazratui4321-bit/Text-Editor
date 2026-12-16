@@ -1,0 +1,3 @@
+A stack is a linear data structure that operates on a Last-In, First-Out principle, meaning elements are added and removed from the same end called the top. 
+Stacks are indispensable for implementing robust undo and redo functionality in text editors because the most recent editing action is always the first one to be reverted. 
+By pushing state snapshots or command objects onto a history stack, the application can track user modifications step by step and unwind them cleanly when requested.

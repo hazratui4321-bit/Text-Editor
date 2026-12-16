@@ -1,0 +1,3 @@
+Classes serve as blueprints for creating objects in object-oriented programming, encapsulating both data attributes and member functions into a single cohesive unit. 
+In software architecture, structuring an application using classes promotes modularity, maintainability, and a clear separation of concerns. 
+For instance, a text editor can isolate responsibilities by defining distinct classes for the document storage model, the view renderer, the keyboard event listener, and the syntax highlighter.
